@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://joshcolored.vercel.app/" target="_blank">🌐 joshcolored.vercel.app 🌐</a> 
+  <a href="https://josh.krzene.site/" target="_blank">🌐 josh.krzene.site 🌐</a> 
 </p>
 
 
